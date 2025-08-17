@@ -1,0 +1,1 @@
+[{"uid":"1e1d12d175957441","name":"Successful login","time":{"start":1754714787432,"stop":1754714794375,"duration":6943},"status":"skipped","severity":"normal"},{"uid":"b4237530f5e26c39","name":"Successful country and store selection","time":{"start":1755151377755,"stop":1755151397987,"duration":20232},"status":"passed","severity":"normal"}]
