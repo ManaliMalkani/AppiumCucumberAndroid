@@ -69,9 +69,10 @@ public class CountryStoreSelectionPage {
         )).click();
     }
 
-        public void clickContinue() {
-        wait.until(ExpectedConditions.elementToBeClickable(
-                AppiumBy.xpath(CONTINUE_BUTTON_XPATH)
-        )).click();
-    }
+        public LoginPage clickContinue() {
+            wait.until(ExpectedConditions.elementToBeClickable(
+                    AppiumBy.xpath(CONTINUE_BUTTON_XPATH)
+            )).click();
+            return new LoginPage(driver);
+        }
     }

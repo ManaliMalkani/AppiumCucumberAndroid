@@ -1,24 +1,31 @@
 package stepDefinitions;
 
-import io.cucumber.java.en.Then;
-import io.qameta.allure.Attachment;
+import io.cucumber.java.en.*;
 import io.qameta.allure.Step;
-import pages.CountryStoreSelectionPage;
 import pages.LoginPage;
-import utils.DriverManager;
+import utils.TestContext;
 
 import static org.testng.AssertJUnit.assertTrue;
 
 public class LoginSteps {
 
-    private LoginPage loginPage;
+    private final TestContext context;
+    private final LoginPage loginPage;
 
+    public LoginSteps(TestContext context) {
+        this.context = context;
+        this.loginPage = context.getLoginPage();  // ✅ get once
+    }
 
     @Step("user is navigated to the login page")
     @Then("user is navigated to the login page")
     public void userIsNavigatedToTheLoginPage() {
-        loginPage = new LoginPage(DriverManager.getDriver());
         assertTrue("Login page is not displayed", loginPage.isLoginPageDisplayed());
     }
 
+    @Step("the user enters a valid usercode {usercode}")
+    @Given("the user enters a valid usercode {string}")
+    public void theUserEntersAValidUsercode(String usercode) {
+        loginPage.enterUsername(usercode);
+    }
 }

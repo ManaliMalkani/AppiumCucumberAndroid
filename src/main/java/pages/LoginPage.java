@@ -2,6 +2,7 @@ package pages;
 
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.AndroidDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
@@ -24,5 +25,16 @@ public class LoginPage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(
                 AppiumBy.accessibilityId(USERNAME_FIELD_ACCESSIBILITY_ID)
         )).isDisplayed();
+    }
+
+    // ✅ Function to enter username using Appium
+    public void enterUsername(String username) {
+        WebElement usernameField = wait.until(
+                ExpectedConditions.visibilityOfElementLocated(
+                        AppiumBy.accessibilityId(USERNAME_FIELD_ACCESSIBILITY_ID)
+                )
+        );
+        usernameField.clear();      // clears any existing text
+        usernameField.sendKeys(username); // enters username
     }
 }
