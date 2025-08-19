@@ -2,6 +2,7 @@ package stepDefinitions;
 
 import io.cucumber.java.en.*;
 import io.qameta.allure.Step;
+import pages.HomePage;
 import pages.LoginPage;
 import utils.TestContext;
 
@@ -27,5 +28,16 @@ public class LoginSteps {
     @Given("the user enters a valid usercode {string}")
     public void theUserEntersAValidUsercode(String usercode) {
         loginPage.enterUsername(usercode);
+    }
+    @Step("the user enters a valid password {password}")
+    @And("the user enters a valid password {string}")
+    public void theUserEntersAValidPassword(String password) {
+        loginPage.enterPassword(password);
+    }
+
+    @When("the user taps on Login button")
+    public void theUserTapsOnLoginButton() {
+        HomePage homePage = loginPage.clickLoginButton();  // ✅ returns HomePage
+        context.setHomePage(homePage);
     }
 }

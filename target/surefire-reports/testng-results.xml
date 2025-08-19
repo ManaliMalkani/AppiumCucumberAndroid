@@ -2,26 +2,26 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-18T11:50:01 GST" name="AppiumCucumberSuite" finished-at="2025-08-18T11:50:37 GST" duration-ms="35826">
+  <suite started-at="2025-08-19T10:24:23 GST" name="AppiumCucumberSuite" finished-at="2025-08-19T10:25:14 GST" duration-ms="50413">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@4b0d79fc]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-08-18T11:50:01 GST" name="LoginTests" finished-at="2025-08-18T11:50:37 GST" duration-ms="35826">
+    <test started-at="2025-08-19T10:24:23 GST" name="LoginTests" finished-at="2025-08-19T10:25:14 GST" duration-ms="50413">
       <class name="runners.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-18T11:50:01 GST" name="setUpClass" finished-at="2025-08-18T11:50:01 GST" duration-ms="84" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-19T10:24:23 GST" name="setUpClass" finished-at="2025-08-19T10:24:23 GST" duration-ms="89" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@23a5818e]]>
+                <![CDATA[org.testng.TestRunner@4b790d86]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-18T11:50:01 GST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-18T11:50:19 GST" duration-ms="18186" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-19T10:24:23 GST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-19T10:24:41 GST" duration-ms="17784" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -37,7 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-18T11:50:19 GST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-18T11:50:37 GST" duration-ms="17516" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-19T10:24:41 GST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-19T10:25:14 GST" duration-ms="32516" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -53,7 +53,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-18T11:50:37 GST" name="tearDownClass" finished-at="2025-08-18T11:50:37 GST" duration-ms="7" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@4b0d79fc]" started-at="2025-08-19T10:25:14 GST" name="tearDownClass" finished-at="2025-08-19T10:25:14 GST" duration-ms="4" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

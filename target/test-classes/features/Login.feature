@@ -8,6 +8,6 @@ Feature: Login Functionality
   @Positive
   Scenario: Successful login with valid credentials
     Given the user enters a valid usercode "9003301"
-    #And the user enters a valid password "Password123"
-    #When the user taps on Login
-    #Then the user should be navigated to the home screen
+    And the user enters a valid password "19821"
+    When the user taps on Login button
+    Then the user should be navigated to the home screen

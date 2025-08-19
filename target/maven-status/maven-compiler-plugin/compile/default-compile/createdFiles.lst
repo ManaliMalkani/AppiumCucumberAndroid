@@ -1,6 +1,7 @@
+utils/ScreenshotUtils.class
+pages/HomePage.class
 utils/DriverManager.class
 utils/StepListener.class
 pages/LoginPage.class
 utils/TestContext.class
-utils/ScreenshotUtils.class
 pages/CountryStoreSelectionPage.class
