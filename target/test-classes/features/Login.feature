@@ -5,6 +5,11 @@ Feature: Login Functionality
     When user click on Continue Button
     Then user is navigated to the login page
 
+  @Negative
+  Scenario: Login with empty fields
+    When the user leaves the usercode and password fields blank
+    Then login button should be disable
+
   @Positive
   Scenario: Successful login with valid credentials
     Given the user enters a valid usercode "9003301"

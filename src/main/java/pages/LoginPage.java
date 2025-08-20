@@ -28,6 +28,12 @@ public class LoginPage {
         )).isDisplayed();
     }
 
+    public boolean isLoginButtonDisabled() {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(
+                AppiumBy.accessibilityId(LOGIN_BUTTON_ACCESSIBILITY_ID)
+        )).isEnabled();
+    }
+
     // ✅ Function to enter username using Appium
     public void enterUsername(String username) {
         WebElement usernameField = wait.until(

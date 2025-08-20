@@ -1,22 +1,22 @@
 package utils;
 
-import io.qameta.allure.Allure;
+import io.appium.java_client.AppiumDriver;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
-import org.openqa.selenium.WebDriver;
-
-import java.io.ByteArrayInputStream;
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
 
 public class ScreenshotUtils {
-    public static void takeScreenshot(WebDriver driver, String stepName) {
+    public static String captureScreenshot(AppiumDriver driver, String fileName) {
+        File srcFile = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+        String destPath = "screenshots/" + fileName + ".png";
         try {
-            byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-
-            // Attach screenshot to Allure with step name
-            Allure.addAttachment(stepName, new ByteArrayInputStream(screenshot));
-
-        } catch (Exception e) {
-            System.err.println("❌ Failed to capture screenshot: " + e.getMessage());
+            Files.createDirectories(new File("screenshots").toPath());
+            Files.copy(srcFile.toPath(), new File(destPath).toPath());
+        } catch (IOException e) {
+            e.printStackTrace();
         }
+        return destPath;
     }
 }

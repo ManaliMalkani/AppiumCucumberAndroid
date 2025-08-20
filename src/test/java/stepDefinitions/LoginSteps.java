@@ -2,10 +2,12 @@ package stepDefinitions;
 
 import io.cucumber.java.en.*;
 import io.qameta.allure.Step;
+import org.testng.Assert;
 import pages.HomePage;
 import pages.LoginPage;
 import utils.TestContext;
 
+import static org.testng.AssertJUnit.assertFalse;
 import static org.testng.AssertJUnit.assertTrue;
 
 public class LoginSteps {
@@ -35,9 +37,22 @@ public class LoginSteps {
         loginPage.enterPassword(password);
     }
 
+
+    @Step("the user taps on Login button")
     @When("the user taps on Login button")
     public void theUserTapsOnLoginButton() {
         HomePage homePage = loginPage.clickLoginButton();  // ✅ returns HomePage
         context.setHomePage(homePage);
+    }
+    @Step("the user leaves the usercode and password fields blank")
+    @When("the user leaves the usercode and password fields blank")
+    public void theUserLeavesTheUsercodeAndPasswordFieldsBlank() {
+        loginPage.enterUsername("");
+        loginPage.enterPassword("");
+    }
+    @Step("login button should be disable")
+    @Then("login button should be disable")
+    public void loginButtonShouldBeDisable() {
+        assertFalse("Login button is disabled", loginPage.isLoginButtonDisabled());
     }
 }
