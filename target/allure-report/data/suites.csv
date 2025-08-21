@@ -1,4 +1,10 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","20632","Login with empty fields","","Wed Aug 20 16:25:36 GMT+04:00 2025","passed","Wed Aug 20 16:25:56 GMT+04:00 2025","","Login Functionality","Login with empty fields",""
-"","3714","Successful Country Store selection","","Wed Aug 20 16:25:32 GMT+04:00 2025","skipped","Wed Aug 20 16:25:36 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""
-"","46058","Successful login with valid credentials","","Wed Aug 20 16:26:01 GMT+04:00 2025","broken","Wed Aug 20 16:26:47 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
+"","6516","Successful login with valid credentials","","Thu Aug 21 08:50:20 GMT+04:00 2025","skipped","Thu Aug 21 08:50:26 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
+"","17935","Successful Country Store selection","","Thu Aug 21 10:33:06 GMT+04:00 2025","passed","Thu Aug 21 10:33:24 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","10601","Display list of countries","","Thu Aug 21 10:32:55 GMT+04:00 2025","passed","Thu Aug 21 10:33:06 GMT+04:00 2025","","Country Dropdown Selection","Display list of countries",""
+"","25963","Login with empty fields","","Thu Aug 21 10:33:24 GMT+04:00 2025","passed","Thu Aug 21 10:33:50 GMT+04:00 2025","","Login Functionality","Login with empty fields",""
+"","37857","Successful login with valid credentials","","Thu Aug 21 10:33:50 GMT+04:00 2025","passed","Thu Aug 21 10:34:28 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
+"","7509","Login with empty fields","","Thu Aug 21 08:50:12 GMT+04:00 2025","skipped","Thu Aug 21 08:50:19 GMT+04:00 2025","","Login Functionality","Login with empty fields",""
+"","44852","Successful Country Store selection","","Wed Aug 20 22:49:37 GMT+04:00 2025","passed","Wed Aug 20 22:50:22 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""

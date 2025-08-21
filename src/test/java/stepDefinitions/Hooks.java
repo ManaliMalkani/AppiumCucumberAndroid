@@ -9,6 +9,9 @@ import org.openqa.selenium.TakesScreenshot;
 import utils.DriverManager;
 
 import java.io.ByteArrayInputStream;
+import java.nio.charset.StandardCharsets;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 public class Hooks {
 
@@ -30,11 +33,40 @@ public class Hooks {
     }
 
     @AfterStep
-    public void takeScreenshotAfterStep(Scenario scenario) {
-        if (driver != null) {
-            byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-            Allure.addAttachment("📸 Screenshot - " + scenario.getName(),
-                    new ByteArrayInputStream(screenshot));
+    public void afterStep(Scenario scenario) {
+        try {
+            if (DriverManager.getDriver() == null) {
+                System.out.println("⚠️ Driver is NULL, screenshot skipped.");
+                return;
+            }
+
+            // ✅ Screenshot capture
+            byte[] screenshot = ((TakesScreenshot) DriverManager.getDriver()).getScreenshotAs(OutputType.BYTES);
+
+            // ✅ Timestamp for uniqueness
+            String timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss"));
+
+            // 📸 Attach screenshot
+            Allure.getLifecycle().addAttachment(
+                    "Screenshot [" + timestamp + "] - " + scenario.getName(),
+                    "image/png",
+                    "png",
+                    screenshot
+            );
+
+            // 📝 Attach log text
+            String logMessage = "Step executed in scenario: " + scenario.getName()
+                    + " | Status: " + scenario.getStatus()
+                    + " | Time: " + timestamp;
+
+            Allure.addAttachment("Log [" + timestamp + "]", "text/plain",
+                    new ByteArrayInputStream(logMessage.getBytes(StandardCharsets.UTF_8)), ".txt");
+
+            System.out.println("✅ Screenshot + log attached for: " + scenario.getName());
+
+        } catch (Exception e) {
+            System.out.println("❌ Failed to attach screenshot/log: " + e.getMessage());
+            e.printStackTrace();
         }
     }
 }

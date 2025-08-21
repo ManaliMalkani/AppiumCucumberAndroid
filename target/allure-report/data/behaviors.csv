@@ -1,4 +1,5 @@
 "BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
-"0","","0","Login Functionality","1","0","Login with empty fields","0"
-"0","","0","Country Store Selection Functionality","0","1","Successful Country Store selection","0"
-"1","","0","Login Functionality","0","0","Successful login with valid credentials","0"
+"0","","0","Login Functionality","1","1","Successful login with valid credentials","0"
+"0","","0","Country Store Selection Functionality","2","0","Successful Country Store selection","0"
+"0","","0","Country Dropdown Selection","1","0","Display list of countries","0"
+"0","","0","Login Functionality","1","1","Login with empty fields","0"

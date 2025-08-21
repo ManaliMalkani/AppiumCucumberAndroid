@@ -1,7 +1,8 @@
 Feature: Login Functionality
 
   Background:
-    Given user selects country and store
+    Given user selects country
+    And user selects store
     When user click on Continue Button
     Then user is navigated to the login page
 

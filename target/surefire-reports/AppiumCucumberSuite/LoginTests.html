@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>LoginTests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>3/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>3/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Aug 20 16:28:17 GST 2025</td>
+<td>Started on:</td><td>Thu Aug 21 14:09:53 GST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>113 seconds (113632 ms)</td>
+<tr><td>Total time:</td><td>107 seconds (107403 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,43 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid credentials", "Login Functionality"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /Users/mamalkani/Downloads/..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/mamalkani/Downloads/..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 13, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 2807, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e568adf1-57c3-4de5-b39c-bc8fd34edf7f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.HomePage.isHomePageDisplayed(HomePage.java:25)
+	at stepDefinitions.HomeSteps.theUserShouldBeNavigatedToTheHomeScreen(HomeSteps.java:25)
+	at ?.the user should be navigated to the home screen(file:///Users/mamalkani/Downloads/AppiumCucumberFramework/src/test/resources/features/Login.feature:19)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2121443020", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2121443020'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /Users/mamalkani/Downloads/..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/mamalkani/Downloads/..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 13, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 2807, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: e568adf1-57c3-4de5-b39c-bc8fd34edf7f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.HomePage.isHomePageDisplayed(HomePage.java:25)
+	at stepDefinitions.HomeSteps.theUserShouldBeNavigatedToTheHomeScreen(HomeSteps.java:25)
+	at ?.the user should be navigated to the home screen(file:///Users/mamalkani/Downloads/AppiumCucumberFramework/src/test/resources/features/Login.feature:19)
+</pre></div></td>
+<td>42</td>
+<td>runners.TestRunner@428640fa</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -78,18 +115,18 @@ function toggleAllBoxes() {
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with empty fields", "Login Functionality"</td>
 <td></td>
-<td>19</td>
-<td>runners.TestRunner@4b0d79fc</td></tr>
+<td>20</td>
+<td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid credentials", "Login Functionality"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Display list of countries", "Country Dropdown Selection"</td>
 <td></td>
-<td>60</td>
-<td>runners.TestRunner@4b0d79fc</td></tr>
+<td>19</td>
+<td>runners.TestRunner@428640fa</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful Country Store selection", "Country Store Selection Functionality"</td>
 <td></td>
-<td>33</td>
-<td>runners.TestRunner@4b0d79fc</td></tr>
+<td>25</td>
+<td>runners.TestRunner@428640fa</td></tr>
 </table><p>
 </body>
 </html>
