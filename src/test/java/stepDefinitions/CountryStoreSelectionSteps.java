@@ -23,6 +23,7 @@ public class CountryStoreSelectionSteps {
         context.setCountryStoreSelectionPage(this.countryStoreSelectionPage);
     }
 
+    @Step("the user clicks on the Select Country dropdown")
     @Given("the user clicks on the Select Country dropdown")
     public void theUserClicksOnTheSelectCountryDropdown() {
         countryStoreSelectionPage.clickCountryDropdown();
@@ -50,6 +51,22 @@ public class CountryStoreSelectionSteps {
         countryStoreSelectionPage.selectCountry("UAE");
     }
 
+    @When("the user selects {string} from the list")
+    public void theUserSelectsFromTheList(String country) {
+        countryStoreSelectionPage.selectCountry(country);
+    }
+
+    @Then("{string} should be displayed as the selected country in the dropdown")
+    public void shouldBeDisplayedAsTheSelectedCountryInTheDropdown(String expectedCountry) {
+        String actualCountry = countryStoreSelectionPage.getSelectedCountry();
+        Assert.assertEquals(
+                actualCountry,
+                expectedCountry,
+                "❌ Selected country mismatch! Expected: " + expectedCountry + ", but found: " + actualCountry
+        );
+        System.out.println("✅ Country correctly displayed in dropdown: " + actualCountry);
+    }
+
     @Step("user selects store")
     @Given("user selects store")
     public void userSelectStore() {
@@ -63,4 +80,5 @@ public class CountryStoreSelectionSteps {
         LoginPage loginPage = countryStoreSelectionPage.clickContinue();  // ✅ returns LoginPage
         context.setLoginPage(loginPage);  // ✅ save in context
     }
+
 }

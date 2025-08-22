@@ -1,0 +1,1 @@
+Step executed in scenario: Login button should be disabled when mandatory fields are missing | Status: PASSED | Time: 09:38:48

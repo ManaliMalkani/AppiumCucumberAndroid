@@ -59,6 +59,13 @@ public class CountryStoreSelectionPage {
         )).click();
     }
 
+    public String getSelectedCountry() {
+        WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(
+                AppiumBy.accessibilityId("countryInput")   // same as dropdown id
+        ));
+        return element.getText();
+    }
+
     // ✅ Scroll to check if a country is present
     public boolean isCountryPresent(String countryName) {
         try {

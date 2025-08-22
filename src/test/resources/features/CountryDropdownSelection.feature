@@ -20,19 +20,19 @@ Feature: Country Dropdown Selection
       | Georgia |
       | Kenya   |
 
-  #@Positive
-  #Scenario Outline: Select a country from the list
-    #When the user selects "<country>" from the list
-    #Then "<country>" should be displayed as the selected country in the dropdown
+  @Positive
+  Scenario Outline: Select a country from the list
+    When the user selects "<country>" from the list
+    Then "<country>" should be displayed as the selected country in the dropdown
 
-    #Examples:
-      #| country |
-      #| UAE     |
-      #| QATAR   |
-      #| KUWAIT  |
-      #| EGYPT   |
-      #| KSA     |
-      #| BAHRAIN |
+    Examples:
+      | country |
+      | UAE     |
+      | QATAR   |
+      | KUWAIT  |
+      | EGYPT   |
+      | KSA     |
+      | BAHRAIN |
 
   #@Positive
   #Scenario Outline: Search for a country

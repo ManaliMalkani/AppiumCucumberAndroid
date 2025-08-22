@@ -1,10 +1,29 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","6516","Successful login with valid credentials","","Thu Aug 21 08:50:20 GMT+04:00 2025","skipped","Thu Aug 21 08:50:26 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
-"","17935","Successful Country Store selection","","Thu Aug 21 10:33:06 GMT+04:00 2025","passed","Thu Aug 21 10:33:24 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""
+"","45583","Successful login with valid credentials","","Fri Aug 22 09:03:18 GMT+04:00 2025","broken","Fri Aug 22 09:04:04 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
 "  As a user of EVS
   I want to search and select a country
-  So that I can filter and choose the correct store","10601","Display list of countries","","Thu Aug 21 10:32:55 GMT+04:00 2025","passed","Thu Aug 21 10:33:06 GMT+04:00 2025","","Country Dropdown Selection","Display list of countries",""
-"","25963","Login with empty fields","","Thu Aug 21 10:33:24 GMT+04:00 2025","passed","Thu Aug 21 10:33:50 GMT+04:00 2025","","Login Functionality","Login with empty fields",""
-"","37857","Successful login with valid credentials","","Thu Aug 21 10:33:50 GMT+04:00 2025","passed","Thu Aug 21 10:34:28 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
-"","7509","Login with empty fields","","Thu Aug 21 08:50:12 GMT+04:00 2025","skipped","Thu Aug 21 08:50:19 GMT+04:00 2025","","Login Functionality","Login with empty fields",""
-"","44852","Successful Country Store selection","","Wed Aug 20 22:49:37 GMT+04:00 2025","passed","Wed Aug 20 22:50:22 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""
+  So that I can filter and choose the correct store","12168","Select a country from the list","","Fri Aug 22 09:20:26 GMT+04:00 2025","passed","Fri Aug 22 09:20:39 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","12007","Select a country from the list","","Fri Aug 22 09:20:51 GMT+04:00 2025","passed","Fri Aug 22 09:21:03 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"","16444","Successful Country Store selection","","Fri Aug 22 09:21:15 GMT+04:00 2025","passed","Fri Aug 22 09:21:32 GMT+04:00 2025","","Country Store Selection Functionality","Successful Country Store selection",""
+"","19417","Login button should be disabled when mandatory fields are missing","","Fri Aug 22 09:22:40 GMT+04:00 2025","passed","Fri Aug 22 09:23:00 GMT+04:00 2025","","Login Functionality","Login button should be disabled when mandatory fields are missing",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","12302","Select a country from the list","","Fri Aug 22 09:20:39 GMT+04:00 2025","passed","Fri Aug 22 09:20:51 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"","22120","Login button should be disabled when mandatory fields are missing","","Fri Aug 22 09:22:18 GMT+04:00 2025","passed","Fri Aug 22 09:22:40 GMT+04:00 2025","","Login Functionality","Login button should be disabled when mandatory fields are missing",""
+"","26721","Login button should be disabled when mandatory fields are missing","","Fri Aug 22 09:21:52 GMT+04:00 2025","passed","Fri Aug 22 09:22:18 GMT+04:00 2025","","Login Functionality","Login button should be disabled when mandatory fields are missing",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","12287","Select a country from the list","","Fri Aug 22 09:21:03 GMT+04:00 2025","passed","Fri Aug 22 09:21:15 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","11865","Select a country from the list","","Fri Aug 22 09:20:14 GMT+04:00 2025","passed","Fri Aug 22 09:20:26 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","20441","Select a country from the list","","Fri Aug 22 09:19:49 GMT+04:00 2025","passed","Fri Aug 22 09:20:09 GMT+04:00 2025","","Country Dropdown Selection","Select a country from the list",""
+"  As a user of EVS
+  I want to search and select a country
+  So that I can filter and choose the correct store","52106","Display list of countries","","Fri Aug 22 09:18:52 GMT+04:00 2025","passed","Fri Aug 22 09:19:44 GMT+04:00 2025","","Country Dropdown Selection","Display list of countries",""
+"","28343","Successful login with valid credentials","","Fri Aug 22 09:23:00 GMT+04:00 2025","passed","Fri Aug 22 09:23:28 GMT+04:00 2025","","Login Functionality","Successful login with valid credentials",""
+"","19692","Login with empty fields","","Fri Aug 22 09:21:32 GMT+04:00 2025","passed","Fri Aug 22 09:21:51 GMT+04:00 2025","","Login Functionality","Login with empty fields",""

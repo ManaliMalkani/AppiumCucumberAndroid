@@ -31,12 +31,24 @@ public class LoginSteps {
     public void theUserEntersAValidUsercode(String usercode) {
         loginPage.enterUsername(usercode);
     }
+
+    @Step("the user enters {string} in the usercode field")
+    @When("the user enters {string} in the usercode field")
+    public void theUserEntersInTheUsercodeField(String usercode) {
+        loginPage.enterUsername(usercode);
+    }
+
+    @Step("the user enters {string} in the password field")
+    @And("the user enters {string} in the password field")
+    public void theUserEntersInThePasswordField(String password) {
+        loginPage.enterPassword(password);
+    }
+
     @Step("the user enters a valid password {password}")
     @And("the user enters a valid password {string}")
     public void theUserEntersAValidPassword(String password) {
         loginPage.enterPassword(password);
     }
-
 
     @Step("the user taps on Login button")
     @When("the user taps on Login button")
@@ -44,15 +56,10 @@ public class LoginSteps {
         HomePage homePage = loginPage.clickLoginButton();  // ✅ returns HomePage
         context.setHomePage(homePage);
     }
-    @Step("the user leaves the usercode and password fields blank")
-    @When("the user leaves the usercode and password fields blank")
-    public void theUserLeavesTheUsercodeAndPasswordFieldsBlank() {
-        loginPage.enterUsername("");
-        loginPage.enterPassword("");
-    }
-    @Step("login button should be disable")
-    @Then("login button should be disable")
-    public void loginButtonShouldBeDisable() {
+
+    @Step("the login button should be disabled")
+    @Then("the login button should be disabled")
+    public void theLoginButtonShouldBeDisabled() {
         assertFalse("Login button is disabled", loginPage.isLoginButtonDisabled());
     }
 }
