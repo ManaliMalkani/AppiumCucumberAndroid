@@ -1,7 +1,0 @@
-"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
-"1","","0","Login Functionality","1","0","Successful login with valid credentials","0"
-"0","","0","Country Dropdown Selection","6","0","Select a country from the list","0"
-"0","","0","Country Store Selection Functionality","1","0","Successful Country Store selection","0"
-"0","","0","Login Functionality","3","0","Login button should be disabled when mandatory fields are missing","0"
-"0","","0","Country Dropdown Selection","1","0","Display list of countries","0"
-"0","","0","Login Functionality","1","0","Login with empty fields","0"

@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>LoginTests</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>12/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>13/2/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Aug 22 09:51:03 GST 2025</td>
+<td>Started on:</td><td>Tue Aug 26 09:27:02 GST 2025</td>
 </tr>
-<tr><td>Total time:</td><td>258 seconds (258018 ms)</td>
+<tr><td>Total time:</td><td>366 seconds (366551 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,6 +67,95 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button should be disabled when mandatory fields are missing", "Login Functionality"</td>
+<td><div><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Cannot start the &apos;com.maf.evs&apos; application. Consider checking the driver&apos;s troubleshooting documentation. Original error: Error executing adbExec. Original error: &apos;Command &apos;/Users/mamalkani/Library/Android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell am start -W -n com.maf.evs/.SplashActivity -S -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -f 0x10200000&apos; timed out after 20000ms&apos;. Try to increase the 20000ms adb execution timeout represented by &apos;adbExecTimeout&apos; capability 
+Host info: host: &apos;L7L0GQXR36&apos;, ip: &apos;2401:4900:1c68:3727:240a:f1c2:6272:c5eb%en0&apos;
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=.SplashActivity, appium:deviceName=emulator-5554, platformName=ANDROID, appium:automationName=UiAutomator2, appium:app=/Users/mamalkani/AppiumCucumberFramework/src/test/resources/app/EVSapp.apk, appium:appPackage=com.maf.evs}], desiredCapabilities=Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}}]
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:177)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:238)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at utils.DriverManager.initializeDriver(DriverManager.java:31)
+	at stepDefinitions.Hooks.setUp(Hooks.java:22)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1756435781", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1756435781'><pre>org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Cannot start the &apos;com.maf.evs&apos; application. Consider checking the driver&apos;s troubleshooting documentation. Original error: Error executing adbExec. Original error: &apos;Command &apos;/Users/mamalkani/Library/Android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell am start -W -n com.maf.evs/.SplashActivity -S -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -f 0x10200000&apos; timed out after 20000ms&apos;. Try to increase the 20000ms adb execution timeout represented by &apos;adbExecTimeout&apos; capability 
+Host info: host: &apos;L7L0GQXR36&apos;, ip: &apos;2401:4900:1c68:3727:240a:f1c2:6272:c5eb%en0&apos;
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=.SplashActivity, appium:deviceName=emulator-5554, platformName=ANDROID, appium:automationName=UiAutomator2, appium:app=/Users/mamalkani/AppiumCucumberFramework/src/test/resources/app/EVSapp.apk, appium:appPackage=com.maf.evs}], desiredCapabilities=Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}}]
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:177)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:238)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.&lt;init&gt;(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.&lt;init&gt;(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.&lt;init&gt;(AndroidDriver.java:109)
+	at utils.DriverManager.initializeDriver(DriverManager.java:31)
+	at stepDefinitions.Hooks.setUp(Hooks.java:22)
+</pre></div></td>
+<td>52</td>
+<td>runners.TestRunner@428640fa</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: countryInput (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/mamalkani/AppiumCucu..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 13, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 2807, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 0805ff17-b3b9-4d7c-b85d-2475b6e7cc0f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.CountryStoreSelectionPage.waitAndReturnElement(CountryStoreSelectionPage.java:100)
+	at pages.CountryStoreSelectionPage.getSelectedCountry(CountryStoreSelectionPage.java:80)
+	at stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(CountryStoreSelectionSteps.java:61)
+	at ?.&quot;Kenya&quot; should be displayed as the selected country in the dropdown(file:///Users/mamalkani/AppiumCucumberFramework/src/test/resources/features/CountryDropdownSelection.feature:26)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1661178041", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1661178041'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: countryInput (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;15.7&apos;, java.version: &apos;17.0.8&apos;
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/mamalkani/AppiumCucu..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 13, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 2807, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 0805ff17-b3b9-4d7c-b85d-2475b6e7cc0f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.CountryStoreSelectionPage.waitAndReturnElement(CountryStoreSelectionPage.java:100)
+	at pages.CountryStoreSelectionPage.getSelectedCountry(CountryStoreSelectionPage.java:80)
+	at stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(CountryStoreSelectionSteps.java:61)
+	at ?.&quot;Kenya&quot; should be displayed as the selected country in the dropdown(file:///Users/mamalkani/AppiumCucumberFramework/src/test/resources/features/CountryDropdownSelection.feature:26)
+</pre></div></td>
+<td>31</td>
+<td>runners.TestRunner@428640fa</td></tr>
+</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -76,24 +165,19 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search for a country", "Country Dropdown Selection"</td>
 <td></td>
-<td>12</td>
-<td>runners.TestRunner@428640fa</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid credentials", "Login Functionality"</td>
-<td></td>
-<td>24</td>
+<td>34</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button should be disabled when mandatory fields are missing", "Login Functionality"</td>
 <td></td>
-<td>27</td>
+<td>30</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Display list of countries", "Country Dropdown Selection"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
 <td></td>
-<td>44</td>
+<td>12</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
@@ -101,9 +185,14 @@ function toggleAllBoxes() {
 <td>15</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button should be disabled when mandatory fields are missing", "Login Functionality"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful login with valid credentials", "Login Functionality"</td>
 <td></td>
-<td>23</td>
+<td>32</td>
+<td>runners.TestRunner@428640fa</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td></td>
+<td>11</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
@@ -111,29 +200,34 @@ function toggleAllBoxes() {
 <td>13</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button should be disabled when mandatory fields are missing", "Login Functionality"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
 <td></td>
-<td>26</td>
+<td>11</td>
+<td>runners.TestRunner@428640fa</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td></td>
+<td>11</td>
+<td>runners.TestRunner@428640fa</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td></td>
+<td>11</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
 <td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Successful Country Store selection", "Country Store Selection Functionality"</td>
 <td></td>
-<td>19</td>
+<td>18</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Display list of countries", "Country Dropdown Selection"</td>
 <td></td>
-<td>12</td>
+<td>26</td>
 <td>runners.TestRunner@428640fa</td></tr>
 <tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login button should be disabled when mandatory fields are missing", "Login Functionality"</td>
 <td></td>
-<td>21</td>
-<td>runners.TestRunner@428640fa</td></tr>
-<tr>
-<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Select a country from the list", "Country Dropdown Selection"</td>
-<td></td>
-<td>15</td>
+<td>53</td>
 <td>runners.TestRunner@428640fa</td></tr>
 </table><p>
 </body>

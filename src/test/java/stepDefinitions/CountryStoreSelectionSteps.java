@@ -81,4 +81,21 @@ public class CountryStoreSelectionSteps {
         context.setLoginPage(loginPage);  // ✅ save in context
     }
 
+    @Step("the user types {string} in the search bar")
+    @When("the user types {string} in the search bar")
+    public void theUserTypesInTheSearchBar(String keyword) {
+        countryStoreSelectionPage.searchCountry(keyword);
+    }
+
+    @Then("the country list should filter and show {string}")
+    public void theCountryListShouldFilterAndShow(String expectedCountry) {
+        //countryStoreSelectionPage.waitUntilCountryIsVisible(expectedCountry);
+         boolean found = countryStoreSelectionPage.isCountryPresentAfterSearch(expectedCountry);
+
+        Assert.assertTrue(
+                found,
+                "❌ Expected country not found after search: " + expectedCountry
+        );
+        System.out.println("✅ Search successful, found: " + expectedCountry);
+    }
 }

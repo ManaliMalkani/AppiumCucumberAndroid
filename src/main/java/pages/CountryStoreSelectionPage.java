@@ -3,118 +3,132 @@ package pages;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.AndroidDriver;
 import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.By;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-
 import java.io.File;
 import java.io.IOException;
 import java.time.Duration;
+import java.util.List;
 
 public class CountryStoreSelectionPage {
-    private AndroidDriver driver;
-    private WebDriverWait wait;
+    private final AndroidDriver driver;
+    private final WebDriverWait wait;
 
-    // ✅ Locators
-    private static final String COUNTRY_LIST_DROPDOWN_ID = "countryInput";
-    private static final String STORE_LIST_DROPDOWN_XPATH =
-            "//android.view.ViewGroup[@content-desc='storeListDropdown']/android.view.ViewGroup/android.view.ViewGroup[1]/android.widget.TextView";
-
-    private static final String STORE_NAME_XPATH =
+    // 🔹 Locators
+    private static final By COUNTRY_DROPDOWN = AppiumBy.accessibilityId("countryInput");
+    private static final By SEARCH_BAR = AppiumBy.accessibilityId("searchCountryEditText");
+    private static final String STORE_NAME_XPATH_TEMPLATE =
             "//android.view.ViewGroup[@content-desc='%s']/android.widget.TextView";
+    private static final By STORE_LIST_DROPDOWN = By.xpath(
+            "//android.view.ViewGroup[@content-desc='storeListDropdown']/android.view.ViewGroup/android.view.ViewGroup[1]/android.widget.TextView");
+    private static final By CONTINUE_BUTTON = AppiumBy.accessibilityId("Continue");
 
-    private static final String CONTINUE_BUTTON_XPATH =
-            "//android.view.ViewGroup[@content-desc='Continue']/android.widget.TextView";
-
-    // ✅ Constructor
+    // 🔹 Constructor
     public CountryStoreSelectionPage(AndroidDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }
 
-    // ✅ Wait for dropdown to be visible
-    public void waitForCountryDropdown() {
-        wait.until(ExpectedConditions.visibilityOfElementLocated(
-                AppiumBy.accessibilityId(COUNTRY_LIST_DROPDOWN_ID)
-        ));
-    }
-
-    // ✅ Get dropdown element
-    private WebElement getCountryDropdown() {
-        return driver.findElement(AppiumBy.accessibilityId(COUNTRY_LIST_DROPDOWN_ID));
-    }
-
-    // ✅ Click dropdown
+    // 🔹 Country dropdown
     public void clickCountryDropdown() {
-        waitForCountryDropdown();
-        getCountryDropdown().click();
+        waitAndClick(COUNTRY_DROPDOWN);
     }
 
-    // ✅ Scroll and select a country by AccessibilityId
     public void selectCountry(String countryName) {
-        scrollToCountry(countryName);
-        wait.until(ExpectedConditions.elementToBeClickable(
-                AppiumBy.accessibilityId(countryName)
-        )).click();
+        scrollToElementByDesc(countryName);
+        waitAndClick(AppiumBy.accessibilityId(countryName));
     }
 
-    public String getSelectedCountry() {
-        WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(
-                AppiumBy.accessibilityId("countryInput")   // same as dropdown id
-        ));
-        return element.getText();
-    }
-
-    // ✅ Scroll to check if a country is present
-    public boolean isCountryPresent(String countryName) {
+    public void searchCountry(String keyword) {
         try {
-            scrollToCountry(countryName);
-            WebElement element = driver.findElement(AppiumBy.accessibilityId(countryName));
-            return element.isDisplayed();
+            WebElement searchBar = waitAndReturnElement(SEARCH_BAR);
+            searchBar.clear();
+            searchBar.sendKeys(keyword);
+            wait.until(ExpectedConditions.presenceOfElementLocated(
+                    By.xpath("//android.widget.TextView[contains(@text,'" + keyword + "')]")
+            ));
+            driver.hideKeyboard();
+
+            List<WebElement> countries = driver.findElements(By.className("android.widget.TextView"));
+            countries.forEach(c -> System.out.println("👉 Country option text: " + c.getText()));
         } catch (Exception e) {
-            System.out.println("❌ Could not find country: " + countryName);
-            // Screenshot for debugging
-            File screenshot = driver.getScreenshotAs(OutputType.FILE);
-            try {
-                FileUtils.copyFile(screenshot, new File("screenshots/missing_" + countryName + ".png"));
-            } catch (IOException ioException) {
-                ioException.printStackTrace();
-            }
+            System.out.println("❌ Unable to search for country: " + keyword + " | " + e.getMessage());
+        }
+    }
+
+    public boolean isCountryPresentAfterSearch(String country) {
+        try {
+            WebElement countryElement = wait.until(
+                    ExpectedConditions.presenceOfElementLocated(
+                            AppiumBy.androidUIAutomator(
+                                    "new UiSelector().className(\"android.widget.TextView\").textContains(\"" + country + "\")"
+                            )
+                    )
+            );
+            System.out.println("✅ Found country: " + countryElement.getText());
+            return true;
+        } catch (Exception e) {
+            System.out.println("❌ Country not found: " + country + " | " + e.getMessage());
             return false;
         }
     }
 
-    // 🔹 Reusable scroll method
-    private void scrollToCountry(String countryName) {
-        String uiScrollable = "new UiScrollable(new UiSelector().scrollable(true))"
-                + ".scrollIntoView(new UiSelector().description(\"" + countryName + "\"));";
-
-        try {
-            driver.findElement(AppiumBy.androidUIAutomator(uiScrollable));
-        } catch (Exception e) {
-            // Retry once in case of lazy loading
-            driver.findElement(AppiumBy.androidUIAutomator(uiScrollable));
-        }
+    public String getSelectedCountry() {
+        return waitAndReturnElement(COUNTRY_DROPDOWN).getText();
     }
 
+    // 🔹 Store dropdown
     public void clickStoreListDropdown() {
-        wait.until(ExpectedConditions.elementToBeClickable(
-                AppiumBy.xpath(STORE_LIST_DROPDOWN_XPATH)
-        )).click();
+        waitAndClick(STORE_LIST_DROPDOWN);
     }
 
     public void selectStore(String storeName) {
-        String finalXpath = String.format(STORE_NAME_XPATH, storeName);
-        wait.until(ExpectedConditions.elementToBeClickable(
-                AppiumBy.xpath(finalXpath)
-        )).click();
+        String finalXpath = String.format(STORE_NAME_XPATH_TEMPLATE, storeName);
+        waitAndClick(By.xpath(finalXpath));
     }
 
     public LoginPage clickContinue() {
-        wait.until(ExpectedConditions.elementToBeClickable(
-                AppiumBy.xpath(CONTINUE_BUTTON_XPATH)
-        )).click();
+        waitAndClick(CONTINUE_BUTTON);
         return new LoginPage(driver);
+    }
+
+    // 🔹 Helpers
+    private WebElement waitAndReturnElement(By locator) {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
+
+    private void waitAndClick(By locator) {
+        wait.until(ExpectedConditions.elementToBeClickable(locator)).click();
+    }
+
+    private void scrollToElementByDesc(String desc) {
+        String uiScrollable = "new UiScrollable(new UiSelector().scrollable(true))" +
+                ".scrollIntoView(new UiSelector().description(\"" + desc + "\"));";
+        driver.findElement(AppiumBy.androidUIAutomator(uiScrollable));
+    }
+
+    // Check if a country is present in the dropdown
+    public boolean isCountryPresent(String countryName) {
+        try {
+            scrollToElementByDesc(countryName); // scroll if needed
+            WebElement countryElement = driver.findElement(AppiumBy.accessibilityId(countryName));
+            return countryElement.isDisplayed();
+        } catch (Exception e) {
+            System.out.println("❌ Could not find country: " + countryName);
+            takeScreenshot("missing_" + countryName);
+            return false;
+        }
+    }
+    // 🔹 Optional: Screenshot helper
+    private void takeScreenshot(String fileName) {
+        File screenshot = driver.getScreenshotAs(OutputType.FILE);
+        try {
+            FileUtils.copyFile(screenshot, new File("screenshots/" + fileName + ".png"));
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 }

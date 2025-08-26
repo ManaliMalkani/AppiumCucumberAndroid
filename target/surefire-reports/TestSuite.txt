@@ -1,4 +1,46 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 263.4 s -- in TestSuite
+Tests run: 15, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 366.9 s <<< FAILURE! -- in TestSuite
+runners.TestRunner.runScenario["Select a country from the list", "Country Dropdown Selection"](9) -- Time elapsed: 31.40 s <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: countryInput (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.1', revision: '03f8ede370'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.7', java.version: '17.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/mamalkani/AppiumCucu..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 560, appium:deviceScreenSize: 1440x3120, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 3.5, appium:platformVersion: 13, appium:statBarHeight: 84, appium:takesScreenshot: true, appium:viewportRect: {height: 2807, left: 0, top: 84, width: 1440}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 0805ff17-b3b9-4d7c-b85d-2475b6e7cc0f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.CountryStoreSelectionPage.waitAndReturnElement(CountryStoreSelectionPage.java:100)
+	at pages.CountryStoreSelectionPage.getSelectedCountry(CountryStoreSelectionPage.java:80)
+	at stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(CountryStoreSelectionSteps.java:61)
+	at ✽."Kenya" should be displayed as the selected country in the dropdown(file:///Users/mamalkani/AppiumCucumberFramework/src/test/resources/features/CountryDropdownSelection.feature:26)
+
+runners.TestRunner.runScenario["Login button should be disabled when mandatory fields are missing", "Login Functionality"](13) -- Time elapsed: 52.35 s <<< FAILURE!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Cannot start the 'com.maf.evs' application. Consider checking the driver's troubleshooting documentation. Original error: Error executing adbExec. Original error: 'Command '/Users/mamalkani/Library/Android/sdk/platform-tools/adb -P 5037 -s emulator-5554 shell am start -W -n com.maf.evs/.SplashActivity -S -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -f 0x10200000' timed out after 20000ms'. Try to increase the 20000ms adb execution timeout represented by 'adbExecTimeout' capability 
+Host info: host: 'L7L0GQXR36', ip: '2401:4900:1c68:3727:240a:f1c2:6272:c5eb%en0'
+Build info: version: '4.14.1', revision: '03f8ede370'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.7', java.version: '17.0.8'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=.SplashActivity, appium:deviceName=emulator-5554, platformName=ANDROID, appium:automationName=UiAutomator2, appium:app=/Users/mamalkani/AppiumCucumberFramework/src/test/resources/app/EVSapp.apk, appium:appPackage=com.maf.evs}], desiredCapabilities=Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}}]
+Capabilities {appium:app: /Users/mamalkani/AppiumCucu..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:deviceName: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+	at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:177)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:238)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:268)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:163)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:90)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:102)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:109)
+	at utils.DriverManager.initializeDriver(DriverManager.java:31)
+	at stepDefinitions.Hooks.setUp(Hooks.java:22)
+

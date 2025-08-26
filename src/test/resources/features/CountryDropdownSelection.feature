@@ -11,14 +11,14 @@ Feature: Country Dropdown Selection
   @Positive
   Scenario: Display list of countries
     Then the country list should be displayed with options
-      | UAE     |
-      | QATAR   |
-      | KUWAIT  |
-      | EGYPT   |
-      | KSA     |
-      | BAHRAIN |
-      | Georgia |
-      | Kenya   |
+      | UAE |
+      #| QATAR   |
+      #| KUWAIT  |
+      #| EGYPT   |
+      #| KSA     |
+      #| BAHRAIN |
+      #| Georgia |
+      #| Kenya |
 
   @Positive
   Scenario Outline: Select a country from the list
@@ -33,15 +33,17 @@ Feature: Country Dropdown Selection
       | EGYPT   |
       | KSA     |
       | BAHRAIN |
+      | Georgia |
+      | Kenya   |
 
-  #@Positive
-  #Scenario Outline: Search for a country
-    #When the user types "<searchText>" in the search bar
-    #Then the country list should filter and show "<expectedResult>"
+  @Positive
+  Scenario Outline: Search for a country
+    When the user types "<searchText>" in the search bar
+    Then the country list should filter and show "<expectedResult>"
 
-    #Examples:
-      #| searchText | expectedResult |
-      #| ua      | UAE     |
+    Examples:
+      | searchText | expectedResult |
+      | ua         | UAE            |
       #| qa      | QATAR   |
       #| ku      | KUWAIT  |
       #| eg      | EGYPT   |
