@@ -1,6 +1,7 @@
 package stepDefinitions;
 
 import io.appium.java_client.android.AndroidDriver;
+import io.cucumber.java.PendingException;
 import io.cucumber.java.en.*;
 import io.qameta.allure.Step;
 import org.openqa.selenium.WebElement;
@@ -54,6 +55,7 @@ public class CountryStoreSelectionSteps {
     @When("the user selects {string} from the list")
     public void theUserSelectsFromTheList(String country) {
         countryStoreSelectionPage.selectCountry(country);
+        //countryStoreSelectionPage.scrollAndSelectCountry(country);
     }
 
     @Then("{string} should be displayed as the selected country in the dropdown")
@@ -94,8 +96,19 @@ public class CountryStoreSelectionSteps {
 
         Assert.assertTrue(
                 found,
-                "❌ Expected country not found after search: " + expectedCountry
+                "Expected country found after search: " + expectedCountry
         );
         System.out.println("✅ Search successful, found: " + expectedCountry);
+    }
+
+    @Then("no countries should be displayed")
+    public void noCountriesShouldBeDisplayed() {
+        boolean empty = countryStoreSelectionPage.isCountryListEmpty();
+
+        Assert.assertTrue(
+                empty,
+                "❌ Expected no countries to be displayed, but list is not empty!"
+        );
+        System.out.println("✅ Verified no countries are displayed");
     }
 }

@@ -12,13 +12,13 @@ Feature: Country Dropdown Selection
   Scenario: Display list of countries
     Then the country list should be displayed with options
       | UAE |
-      #| QATAR   |
-      #| KUWAIT  |
-      #| EGYPT   |
-      #| KSA     |
-      #| BAHRAIN |
-      #| Georgia |
-      #| Kenya |
+      | QATAR   |
+      | KUWAIT  |
+      | EGYPT   |
+      | KSA     |
+      | BAHRAIN |
+      | Georgia |
+      | Kenya |
 
   @Positive
   Scenario Outline: Select a country from the list
@@ -34,7 +34,8 @@ Feature: Country Dropdown Selection
       | KSA     |
       | BAHRAIN |
       | Georgia |
-      | Kenya   |
+      #| Kenya   |
+
 
   @Positive
   Scenario Outline: Search for a country
@@ -44,16 +45,18 @@ Feature: Country Dropdown Selection
     Examples:
       | searchText | expectedResult |
       | ua         | UAE            |
-      #| qa      | QATAR   |
-      #| ku      | KUWAIT  |
-      #| eg      | EGYPT   |
-      #| ks      | KSA     |
-      #| bah     | BAHRAIN |
+      | qa      | QATAR   |
+      | ku      | KUWAIT  |
+      | eg      | EGYPT   |
+      | ks      | KSA     |
+      | bah     | BAHRAIN |
+      | ken     | Kenya   |
+      | geo     | Georgia |
 
-  #@Negative
-  #Scenario: Search with invalid input
-    #When the user types "XYZ" in the search bar
-    #Then no countries should be displayed
+  @Negative
+  Scenario: Search with invalid input
+    When the user types "XYZ" in the search bar
+    Then no countries should be displayed
 
   #@UI
   #Scenario: Verify country dropdown UI

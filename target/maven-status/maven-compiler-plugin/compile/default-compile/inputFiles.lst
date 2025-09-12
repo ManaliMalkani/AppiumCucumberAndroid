@@ -1,7 +1,7 @@
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/utils/DriverManager.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/pages/HomePage.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/pages/CountryStoreSelectionPage.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/utils/StepListener.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/pages/LoginPage.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/utils/TestContext.java
-/Users/mamalkani/AppiumCucumberFramework/src/main/java/utils/ScreenshotUtils.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/pages/HomePage.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/pages/CountryStoreSelectionPage.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/utils/DriverManager.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/utils/ScreenshotUtils.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/pages/LoginPage.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/utils/StepListener.java
+/Users/manalimalkani/Projects/evs-automation/src/main/java/utils/TestContext.java

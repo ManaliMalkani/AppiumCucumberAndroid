@@ -1,0 +1,1 @@
+Step executed in scenario: Search with invalid input | Status: UNDEFINED | Time: 13:33:00
