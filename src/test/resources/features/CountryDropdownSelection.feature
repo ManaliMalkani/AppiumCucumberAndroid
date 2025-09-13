@@ -20,7 +20,7 @@ Feature: Country Dropdown Selection
       | Georgia |
       | Kenya |
 
-  @Positive
+  @Positive1
   Scenario Outline: Select a country from the list
     When the user selects "<country>" from the list
     Then "<country>" should be displayed as the selected country in the dropdown
@@ -58,8 +58,7 @@ Feature: Country Dropdown Selection
     When the user types "XYZ" in the search bar
     Then no countries should be displayed
 
-  #@UI
-  #Scenario: Verify country dropdown UI
-    #Then the search field should be visible
-    #And each country option should have a radio button
-    #And the previously selected country should be highlighted
+  @UI
+  Scenario: Verify country dropdown UI
+    Then the search field should be visible
+    And each country option should have a radio button

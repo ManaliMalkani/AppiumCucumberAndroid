@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="601.566" tests="22" errors="0" skipped="0" failures="2">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="180.01" tests="10" errors="0" skipped="0" failures="1">
   <properties>
     <property name="java.specification.version" value="24"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -13,7 +13,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
-    <property name="sun.java.command" value="/Users/manalimalkani/Projects/evs-automation/target/surefire/surefirebooter-20250912221852922_3.jar /Users/manalimalkani/Projects/evs-automation/target/surefire 2025-09-12T22-18-52_883-jvmRun1 surefire-20250912221852922_1tmp surefire_0-20250912221852922_2tmp"/>
+    <property name="sun.java.command" value="/Users/manalimalkani/Projects/evs-automation/target/surefire/surefirebooter-20250913153301437_3.jar /Users/manalimalkani/Projects/evs-automation/target/surefire 2025-09-13T15-33-01_404-jvmRun1 surefire-20250913153301437_1tmp surefire_0-20250913153301437_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/Users/manalimalkani/Projects/evs-automation/target/test-classes:/Users/manalimalkani/Projects/evs-automation/target/classes:/Users/manalimalkani/.m2/repository/io/appium/java-client/9.0.0/java-client-9.0.0.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-support/4.35.0/selenium-support-4.35.0.jar:/Users/manalimalkani/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/manalimalkani/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/manalimalkani/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-java/4.14.1/selenium-java-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.14.1/selenium-chrome-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.14.1/selenium-chromium-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v116/4.14.1/selenium-devtools-v116-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v117/4.14.1/selenium-devtools-v117-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v118/4.14.1/selenium-devtools-v118-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.14.1/selenium-devtools-v85-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.14.1/selenium-edge-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.14.1/selenium-firefox-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.14.1/selenium-ie-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.14.1/selenium-safari-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-api/4.14.1/selenium-api-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.14.1/selenium-remote-driver-4.14.1.jar:/Users/manalimalkani/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/manalimalkani/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar:/Users/manalimalkani/.m2/repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/Users/manalimalkani/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/manalimalkani/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/manalimalkani/.m2/repository/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar:/Users/manalimalkani/.m2/repository/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar:/Users/manalimalkani/.m2/repository/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-api/1.28.0/opentelemetry-api-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-context/1.28.0/opentelemetry-context-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.28.0/opentelemetry-exporter-logging-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.28.0/opentelemetry-sdk-metrics-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-extension-incubator/1.28.0-alpha/opentelemetry-extension-incubator-1.28.0-alpha.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.28.0/opentelemetry-sdk-logs-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.28.0/opentelemetry-sdk-common-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.28.0/opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.28.0/opentelemetry-sdk-extension-autoconfigure-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-api-events/1.28.0-alpha/opentelemetry-api-events-1.28.0-alpha.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.28.0/opentelemetry-sdk-trace-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.28.0/opentelemetry-sdk-1.28.0.jar:/Users/manalimalkani/.m2/repository/io/opentelemetry/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/manalimalkani/.m2/repository/net/bytebuddy/byte-buddy/1.14.5/byte-buddy-1.14.5.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-http/4.14.1/selenium-http-4.14.1.jar:/Users/manalimalkani/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-json/4.14.1/selenium-json-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.14.1/selenium-manager-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/seleniumhq/selenium/selenium-os/4.14.1/selenium-os-4.14.1.jar:/Users/manalimalkani/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-java/7.14.0/cucumber-java-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-core/7.14.0/cucumber-core-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-gherkin/7.14.0/cucumber-gherkin-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.14.0/cucumber-gherkin-messages-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/messages/22.0.0/messages-22.0.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/tag-expressions/5.0.6/tag-expressions-5.0.6.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-expressions/16.1.2/cucumber-expressions-16.1.2.jar:/Users/manalimalkani/.m2/repository/io/cucumber/datatable/7.14.0/datatable-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-plugin/7.14.0/cucumber-plugin-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/docstring/7.14.0/docstring-7.14.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/html-formatter/20.4.0/html-formatter-20.4.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/junit-xml-formatter/0.2.0/junit-xml-formatter-0.2.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/ci-environment/9.2.0/ci-environment-9.2.0.jar:/Users/manalimalkani/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-testng/7.14.0/cucumber-testng-7.14.0.jar:/Users/manalimalkani/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/manalimalkani/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/manalimalkani/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/manalimalkani/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/Users/manalimalkani/.m2/repository/io/qameta/allure/allure-cucumber7-jvm/2.24.0/allure-cucumber7-jvm-2.24.0.jar:/Users/manalimalkani/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/Users/manalimalkani/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/manalimalkani/.m2/repository/io/cucumber/cucumber-picocontainer/7.20.1/cucumber-picocontainer-7.20.1.jar:/Users/manalimalkani/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:/Users/manalimalkani/.m2/repository/io/qameta/allure/allure-testng/2.24.0/allure-testng-2.24.0.jar:/Users/manalimalkani/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
     <property name="allure.results.directory" value="target/allure-results"/>
@@ -30,7 +30,7 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="apple.awt.application.name" value="ForkedBooter"/>
-    <property name="surefire.real.class.path" value="/Users/manalimalkani/Projects/evs-automation/target/surefire/surefirebooter-20250912221852922_3.jar"/>
+    <property name="surefire.real.class.path" value="/Users/manalimalkani/Projects/evs-automation/target/surefire/surefirebooter-20250913153301437_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="24.0.2"/>
     <property name="user.name" value="manalimalkani"/>
@@ -45,6 +45,7 @@
     <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
     <property name="java.io.tmpdir" value="/var/folders/3k/04l9ff6s5w7_nq6r2wzkyplr0000gn/T/"/>
     <property name="java.version" value="24.0.2"/>
+    <property name="cucumber.filter.tags" value="@Positive"/>
     <property name="user.dir" value="/Users/manalimalkani/Projects/evs-automation"/>
     <property name="os.arch" value="aarch64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
@@ -57,12 +58,12 @@
     <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
     <property name="java.class.version" value="68.0"/>
   </properties>
-  <testcase name="runScenario[&quot;Display list of countries&quot;, &quot;Country Dropdown Selection&quot;](1)" classname="runners.TestRunner" time="20.194">
+  <testcase name="runScenario[&quot;Display list of countries&quot;, &quot;Country Dropdown Selection&quot;](1)" classname="runners.TestRunner" time="18.202">
     <system-out><![CDATA[
 @Positive
 Scenario: Display list of countries                      # src/test/resources/features/CountryDropdownSelection.feature:12
-✅ Driver initialized: AndroidDriver:  on ANDROID (b8d67d86-d056-4b91-af4e-2c0a1e114033)
-Driver in Hooks: AndroidDriver:  on ANDROID (b8d67d86-d056-4b91-af4e-2c0a1e114033)
+✅ Driver initialized: AndroidDriver:  on ANDROID (a43e631c-22de-435d-8a94-b7b0794c7e4a)
+Driver in Hooks: AndroidDriver:  on ANDROID (a43e631c-22de-435d-8a94-b7b0794c7e4a)
   Given the user clicks on the Select Country dropdown   # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Display list of countries
 ✅ Country found in dropdown: UAE
@@ -90,131 +91,12 @@ SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](2)" classname="runners.TestRunner" time="42.675">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                         # src/test/resources/features/CountryDropdownSelection.feature:30
-✅ Driver initialized: AndroidDriver:  on ANDROID (3b35ac92-9206-4cd3-940f-72e309fd0aa5)
-Driver in Hooks: AndroidDriver:  on ANDROID (3b35ac92-9206-4cd3-940f-72e309fd0aa5)
-  Given the user clicks on the Select Country dropdown                   # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): UAE
-  When the user selects "UAE" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: UAE
-  Then "UAE" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](3)" classname="runners.TestRunner" time="37.801">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                           # src/test/resources/features/CountryDropdownSelection.feature:31
-✅ Driver initialized: AndroidDriver:  on ANDROID (8b3f662e-419b-4759-97b5-82e83129d55c)
-Driver in Hooks: AndroidDriver:  on ANDROID (8b3f662e-419b-4759-97b5-82e83129d55c)
-  Given the user clicks on the Select Country dropdown                     # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): QATAR
-  When the user selects "QATAR" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: QATAR
-  Then "QATAR" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](4)" classname="runners.TestRunner" time="37.662">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                            # src/test/resources/features/CountryDropdownSelection.feature:32
-✅ Driver initialized: AndroidDriver:  on ANDROID (226d0877-9c90-4bd6-9ade-142de6ce20db)
-Driver in Hooks: AndroidDriver:  on ANDROID (226d0877-9c90-4bd6-9ade-142de6ce20db)
-  Given the user clicks on the Select Country dropdown                      # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): KUWAIT
-  When the user selects "KUWAIT" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: KUWAIT
-  Then "KUWAIT" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](5)" classname="runners.TestRunner" time="38.755">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                           # src/test/resources/features/CountryDropdownSelection.feature:33
-✅ Driver initialized: AndroidDriver:  on ANDROID (81f9fbe0-1faf-4701-b916-91f8bea0097e)
-Driver in Hooks: AndroidDriver:  on ANDROID (81f9fbe0-1faf-4701-b916-91f8bea0097e)
-  Given the user clicks on the Select Country dropdown                     # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): EGYPT
-  When the user selects "EGYPT" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: EGYPT
-  Then "EGYPT" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](6)" classname="runners.TestRunner" time="38.073">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                         # src/test/resources/features/CountryDropdownSelection.feature:34
-✅ Driver initialized: AndroidDriver:  on ANDROID (98bb4fb9-aa5d-43ce-a59b-a85f98d4fe14)
-Driver in Hooks: AndroidDriver:  on ANDROID (98bb4fb9-aa5d-43ce-a59b-a85f98d4fe14)
-  Given the user clicks on the Select Country dropdown                   # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): KSA
-  When the user selects "KSA" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: KSA
-  Then "KSA" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](7)" classname="runners.TestRunner" time="38.019">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                             # src/test/resources/features/CountryDropdownSelection.feature:35
-✅ Driver initialized: AndroidDriver:  on ANDROID (f8474b83-8ee1-4add-9065-c9be131cadcf)
-Driver in Hooks: AndroidDriver:  on ANDROID (f8474b83-8ee1-4add-9065-c9be131cadcf)
-  Given the user clicks on the Select Country dropdown                       # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): BAHRAIN
-  When the user selects "BAHRAIN" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: BAHRAIN
-  Then "BAHRAIN" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Select a country from the list&quot;, &quot;Country Dropdown Selection&quot;](8)" classname="runners.TestRunner" time="39.23">
-    <system-out><![CDATA[
-@Positive
-Scenario Outline: Select a country from the list                             # src/test/resources/features/CountryDropdownSelection.feature:36
-✅ Driver initialized: AndroidDriver:  on ANDROID (027dd6fb-e427-4ff4-8dd1-936f1eac2edb)
-Driver in Hooks: AndroidDriver:  on ANDROID (027dd6fb-e427-4ff4-8dd1-936f1eac2edb)
-  Given the user clicks on the Select Country dropdown                       # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Select a country from the list
-✅ Selected country (fast path): Georgia
-  When the user selects "Georgia" from the list                              # stepDefinitions.CountryStoreSelectionSteps.theUserSelectsFromTheList(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Country correctly displayed in dropdown: Georgia
-  Then "Georgia" should be displayed as the selected country in the dropdown # stepDefinitions.CountryStoreSelectionSteps.shouldBeDisplayedAsTheSelectedCountryInTheDropdown(java.lang.String)
-✅ Screenshot + log attached for: Select a country from the list
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](9)" classname="runners.TestRunner" time="16.317">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](2)" classname="runners.TestRunner" time="11.198">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                 # src/test/resources/features/CountryDropdownSelection.feature:47
-✅ Driver initialized: AndroidDriver:  on ANDROID (0f11aca3-40ef-4ec8-a1a5-4ed6a4704675)
-Driver in Hooks: AndroidDriver:  on ANDROID (0f11aca3-40ef-4ec8-a1a5-4ed6a4704675)
+✅ Driver initialized: AndroidDriver:  on ANDROID (274d81d6-ff8e-49db-aee4-361c1fc321ec)
+Driver in Hooks: AndroidDriver:  on ANDROID (274d81d6-ff8e-49db-aee4-361c1fc321ec)
   Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: ua
@@ -227,50 +109,30 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](10)" classname="runners.TestRunner" time="32.218">
-    <failure message="Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: searchCountryEditText (tried for 20 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;14.7.7&apos;, java.version: &apos;24.0.2&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}&#10;Session ID: 5a1dc9d9-c994-444b-b5d6-ce6ced0acf58" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
-Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: searchCountryEditText (tried for 20 second(s) with 500 milliseconds interval)
-Build info: version: '4.14.1', revision: '03f8ede370'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
-Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 5a1dc9d9-c994-444b-b5d6-ce6ced0acf58
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at pages.CountryStoreSelectionPage.clickCountryDropdown(CountryStoreSelectionPage.java:49)
-	at stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown(CountryStoreSelectionSteps.java:30)
-	at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkani/Projects/evs-automation/src/test/resources/features/CountryDropdownSelection.feature:9)
-]]></failure>
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](3)" classname="runners.TestRunner" time="13.892">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                 # src/test/resources/features/CountryDropdownSelection.feature:48
-✅ Driver initialized: AndroidDriver:  on ANDROID (5a1dc9d9-c994-444b-b5d6-ce6ced0acf58)
-Driver in Hooks: AndroidDriver:  on ANDROID (5a1dc9d9-c994-444b-b5d6-ce6ced0acf58)
+✅ Driver initialized: AndroidDriver:  on ANDROID (ff5dc9b5-876c-4b10-9177-fc5f6621bf8b)
+Driver in Hooks: AndroidDriver:  on ANDROID (ff5dc9b5-876c-4b10-9177-fc5f6621bf8b)
   Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: searchCountryEditText (tried for 20 second(s) with 500 milliseconds interval)
-Build info: version: '4.14.1', revision: '03f8ede370'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
-Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 5a1dc9d9-c994-444b-b5d6-ce6ced0acf58
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-	at pages.CountryStoreSelectionPage.clickCountryDropdown(CountryStoreSelectionPage.java:49)
-	at stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown(CountryStoreSelectionSteps.java:30)
-	at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkani/Projects/evs-automation/src/test/resources/features/CountryDropdownSelection.feature:9)
-
 ✅ Screenshot + log attached for: Search for a country
+✅ Country selected: qa
   When the user types "qa" in the search bar           # stepDefinitions.CountryStoreSelectionSteps.theUserTypesInTheSearchBar(java.lang.String)
+✅ Screenshot + log attached for: Search for a country
+Founf
+✅ Search successful, found: QATAR
   Then the country list should filter and show "QATAR" # stepDefinitions.CountryStoreSelectionSteps.theCountryListShouldFilterAndShow(java.lang.String)
+✅ Screenshot + log attached for: Search for a country
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](11)" classname="runners.TestRunner" time="15.834">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](4)" classname="runners.TestRunner" time="12.904">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                  # src/test/resources/features/CountryDropdownSelection.feature:49
-✅ Driver initialized: AndroidDriver:  on ANDROID (976b0321-8f43-423b-9847-2755199277eb)
-Driver in Hooks: AndroidDriver:  on ANDROID (976b0321-8f43-423b-9847-2755199277eb)
+✅ Driver initialized: AndroidDriver:  on ANDROID (4caf7dbc-01e4-48b4-a0d6-d14abd721b81)
+Driver in Hooks: AndroidDriver:  on ANDROID (4caf7dbc-01e4-48b4-a0d6-d14abd721b81)
   Given the user clicks on the Select Country dropdown  # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: ku
@@ -283,12 +145,12 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](12)" classname="runners.TestRunner" time="13.347">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](5)" classname="runners.TestRunner" time="12.364">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                 # src/test/resources/features/CountryDropdownSelection.feature:50
-✅ Driver initialized: AndroidDriver:  on ANDROID (6f972a1e-d8cc-4f50-91aa-034fe11d0fc0)
-Driver in Hooks: AndroidDriver:  on ANDROID (6f972a1e-d8cc-4f50-91aa-034fe11d0fc0)
+✅ Driver initialized: AndroidDriver:  on ANDROID (56da88c9-2c3b-4876-8e9d-b4232b5cb17e)
+Driver in Hooks: AndroidDriver:  on ANDROID (56da88c9-2c3b-4876-8e9d-b4232b5cb17e)
   Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: eg
@@ -301,12 +163,12 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](13)" classname="runners.TestRunner" time="11.445">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](6)" classname="runners.TestRunner" time="12.08">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                 # src/test/resources/features/CountryDropdownSelection.feature:51
-✅ Driver initialized: AndroidDriver:  on ANDROID (63725d24-c6e9-4ee0-979f-d187df410e14)
-Driver in Hooks: AndroidDriver:  on ANDROID (63725d24-c6e9-4ee0-979f-d187df410e14)
+✅ Driver initialized: AndroidDriver:  on ANDROID (905eb755-b8b0-42a4-8852-f6661d62854f)
+Driver in Hooks: AndroidDriver:  on ANDROID (905eb755-b8b0-42a4-8852-f6661d62854f)
   Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: ks
@@ -319,12 +181,12 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](14)" classname="runners.TestRunner" time="13.273">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](7)" classname="runners.TestRunner" time="12.227">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                   # src/test/resources/features/CountryDropdownSelection.feature:52
-✅ Driver initialized: AndroidDriver:  on ANDROID (a18aaf17-08e8-4210-bf91-8a9dee437bc8)
-Driver in Hooks: AndroidDriver:  on ANDROID (a18aaf17-08e8-4210-bf91-8a9dee437bc8)
+✅ Driver initialized: AndroidDriver:  on ANDROID (b26edafb-f1a5-4ea1-9150-cd0e9779f1ed)
+Driver in Hooks: AndroidDriver:  on ANDROID (b26edafb-f1a5-4ea1-9150-cd0e9779f1ed)
   Given the user clicks on the Select Country dropdown   # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: bah
@@ -337,12 +199,12 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](15)" classname="runners.TestRunner" time="14.079">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](8)" classname="runners.TestRunner" time="19.035">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                 # src/test/resources/features/CountryDropdownSelection.feature:53
-✅ Driver initialized: AndroidDriver:  on ANDROID (bf14b59d-f322-4d37-986c-002b229fdaf7)
-Driver in Hooks: AndroidDriver:  on ANDROID (bf14b59d-f322-4d37-986c-002b229fdaf7)
+✅ Driver initialized: AndroidDriver:  on ANDROID (abdfa4af-368e-474d-a5dc-e4c804644002)
+Driver in Hooks: AndroidDriver:  on ANDROID (abdfa4af-368e-474d-a5dc-e4c804644002)
   Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: ken
@@ -355,12 +217,12 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](16)" classname="runners.TestRunner" time="12.256">
+  <testcase name="runScenario[&quot;Search for a country&quot;, &quot;Country Dropdown Selection&quot;](9)" classname="runners.TestRunner" time="13.589">
     <system-out><![CDATA[
 @Positive
 Scenario Outline: Search for a country                   # src/test/resources/features/CountryDropdownSelection.feature:54
-✅ Driver initialized: AndroidDriver:  on ANDROID (3d2d86f2-f4ea-4b22-bf77-677594b6b45b)
-Driver in Hooks: AndroidDriver:  on ANDROID (3d2d86f2-f4ea-4b22-bf77-677594b6b45b)
+✅ Driver initialized: AndroidDriver:  on ANDROID (d1e63394-1f22-4e1f-86d6-068de196b3c0)
+Driver in Hooks: AndroidDriver:  on ANDROID (d1e63394-1f22-4e1f-86d6-068de196b3c0)
   Given the user clicks on the Select Country dropdown   # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
 ✅ Screenshot + log attached for: Search for a country
 ✅ Country selected: geo
@@ -373,121 +235,14 @@ Founf
 ✅ Driver quit successfully.
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Search with invalid input&quot;, &quot;Country Dropdown Selection&quot;](17)" classname="runners.TestRunner" time="11.656">
-    <system-out><![CDATA[
-@Negative
-Scenario: Search with invalid input                    # src/test/resources/features/CountryDropdownSelection.feature:57
-✅ Driver initialized: AndroidDriver:  on ANDROID (0722f3b8-c94a-4fe7-a877-90baf4d89879)
-Driver in Hooks: AndroidDriver:  on ANDROID (0722f3b8-c94a-4fe7-a877-90baf4d89879)
-  Given the user clicks on the Select Country dropdown # stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown()
-✅ Screenshot + log attached for: Search with invalid input
-✅ Country selected: XYZ
-  When the user types "XYZ" in the search bar          # stepDefinitions.CountryStoreSelectionSteps.theUserTypesInTheSearchBar(java.lang.String)
-✅ Screenshot + log attached for: Search with invalid input
-DEBUG: Filtered elements = 0
-✅ Verified no countries are displayed
-  Then no countries should be displayed                # stepDefinitions.CountryStoreSelectionSteps.noCountriesShouldBeDisplayed()
-✅ Screenshot + log attached for: Search with invalid input
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Successful Country Store selection&quot;, &quot;Country Store Selection Functionality&quot;](18)" classname="runners.TestRunner" time="27.035">
-    <system-out><![CDATA[
-Scenario: Successful Country Store selection # src/test/resources/features/CountryStoreSelection.feature:4
-✅ Driver initialized: AndroidDriver:  on ANDROID (95365ced-2651-4d72-9fc1-ebeb6321f142)
-Driver in Hooks: AndroidDriver:  on ANDROID (95365ced-2651-4d72-9fc1-ebeb6321f142)
-✅ Selected country (fast path): UAE
-  Given user selects country                 # stepDefinitions.CountryStoreSelectionSteps.userSelectsCountry()
-✅ Screenshot + log attached for: Successful Country Store selection
-  And user selects store                     # stepDefinitions.CountryStoreSelectionSteps.userSelectStore()
-✅ Screenshot + log attached for: Successful Country Store selection
-  When user click on Continue Button         # stepDefinitions.CountryStoreSelectionSteps.userClickOnContinueButton()
-✅ Screenshot + log attached for: Successful Country Store selection
-  Then user is navigated to the login page   # stepDefinitions.LoginSteps.userIsNavigatedToTheLoginPage()
-✅ Screenshot + log attached for: Successful Country Store selection
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Login button should be disabled when mandatory fields are missing&quot;, &quot;Login Functionality&quot;](19)" classname="runners.TestRunner" time="25.26">
-    <system-out><![CDATA[
-@Negative
-Scenario Outline: Login button should be disabled when mandatory fields are missing # src/test/resources/features/Login.feature:17
-✅ Driver initialized: AndroidDriver:  on ANDROID (ba4a57c4-96cf-4763-a577-0b116e9f5df0)
-Driver in Hooks: AndroidDriver:  on ANDROID (ba4a57c4-96cf-4763-a577-0b116e9f5df0)
-✅ Selected country (fast path): UAE
-  Given user selects country                                                        # stepDefinitions.CountryStoreSelectionSteps.userSelectsCountry()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And user selects store                                                            # stepDefinitions.CountryStoreSelectionSteps.userSelectStore()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When user click on Continue Button                                                # stepDefinitions.CountryStoreSelectionSteps.userClickOnContinueButton()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then user is navigated to the login page                                          # stepDefinitions.LoginSteps.userIsNavigatedToTheLoginPage()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When the user enters "" in the usercode field                                     # stepDefinitions.LoginSteps.theUserEntersInTheUsercodeField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And the user enters "" in the password field                                      # stepDefinitions.LoginSteps.theUserEntersInThePasswordField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then the login button should be disabled                                          # stepDefinitions.LoginSteps.theLoginButtonShouldBeDisabled()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Login button should be disabled when mandatory fields are missing&quot;, &quot;Login Functionality&quot;](20)" classname="runners.TestRunner" time="28.338">
-    <system-out><![CDATA[
-@Negative
-Scenario Outline: Login button should be disabled when mandatory fields are missing # src/test/resources/features/Login.feature:18
-✅ Driver initialized: AndroidDriver:  on ANDROID (42da53ad-ed75-47b4-af66-588a1a9aefcf)
-Driver in Hooks: AndroidDriver:  on ANDROID (42da53ad-ed75-47b4-af66-588a1a9aefcf)
-✅ Selected country (fast path): UAE
-  Given user selects country                                                        # stepDefinitions.CountryStoreSelectionSteps.userSelectsCountry()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And user selects store                                                            # stepDefinitions.CountryStoreSelectionSteps.userSelectStore()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When user click on Continue Button                                                # stepDefinitions.CountryStoreSelectionSteps.userClickOnContinueButton()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then user is navigated to the login page                                          # stepDefinitions.LoginSteps.userIsNavigatedToTheLoginPage()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When the user enters "12345" in the usercode field                                # stepDefinitions.LoginSteps.theUserEntersInTheUsercodeField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And the user enters "" in the password field                                      # stepDefinitions.LoginSteps.theUserEntersInThePasswordField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then the login button should be disabled                                          # stepDefinitions.LoginSteps.theLoginButtonShouldBeDisabled()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Login button should be disabled when mandatory fields are missing&quot;, &quot;Login Functionality&quot;](21)" classname="runners.TestRunner" time="27.678">
-    <system-out><![CDATA[
-@Negative
-Scenario Outline: Login button should be disabled when mandatory fields are missing # src/test/resources/features/Login.feature:19
-✅ Driver initialized: AndroidDriver:  on ANDROID (01f7a457-e206-4f32-9816-5eaf491f5b40)
-Driver in Hooks: AndroidDriver:  on ANDROID (01f7a457-e206-4f32-9816-5eaf491f5b40)
-✅ Selected country (fast path): UAE
-  Given user selects country                                                        # stepDefinitions.CountryStoreSelectionSteps.userSelectsCountry()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And user selects store                                                            # stepDefinitions.CountryStoreSelectionSteps.userSelectStore()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When user click on Continue Button                                                # stepDefinitions.CountryStoreSelectionSteps.userClickOnContinueButton()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then user is navigated to the login page                                          # stepDefinitions.LoginSteps.userIsNavigatedToTheLoginPage()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  When the user enters "" in the usercode field                                     # stepDefinitions.LoginSteps.theUserEntersInTheUsercodeField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  And the user enters "Password@123" in the password field                          # stepDefinitions.LoginSteps.theUserEntersInThePasswordField(java.lang.String)
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-  Then the login button should be disabled                                          # stepDefinitions.LoginSteps.theLoginButtonShouldBeDisabled()
-✅ Screenshot + log attached for: Login button should be disabled when mandatory fields are missing
-✅ Driver quit successfully.
-]]></system-out>
-  </testcase>
-  <testcase name="runScenario[&quot;Successful login with valid credentials&quot;, &quot;Login Functionality&quot;](22)" classname="runners.TestRunner" time="54.98">
-    <failure message="Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;14.7.7&apos;, java.version: &apos;24.0.2&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}&#10;Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+  <testcase name="runScenario[&quot;Successful login with valid credentials&quot;, &quot;Login Functionality&quot;](10)" classname="runners.TestRunner" time="54.084">
+    <failure message="Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.14.1&apos;, revision: &apos;03f8ede370&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;14.7.7&apos;, java.version: &apos;24.0.2&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}&#10;Session ID: 10efa2af-668f-4a28-b62c-805d9cf81c6b" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
 Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)
 Build info: version: '4.14.1', revision: '03f8ede370'
 System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
 Driver info: io.appium.java_client.android.AndroidDriver
 Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4
+Session ID: 10efa2af-668f-4a28-b62c-805d9cf81c6b
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
 	at pages.HomePage.isHomePageDisplayed(HomePage.java:25)
@@ -497,8 +252,8 @@ Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4
     <system-out><![CDATA[
 @Positive
 Scenario: Successful login with valid credentials      # src/test/resources/features/Login.feature:22
-✅ Driver initialized: AndroidDriver:  on ANDROID (e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4)
-Driver in Hooks: AndroidDriver:  on ANDROID (e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4)
+✅ Driver initialized: AndroidDriver:  on ANDROID (10efa2af-668f-4a28-b62c-805d9cf81c6b)
+Driver in Hooks: AndroidDriver:  on ANDROID (10efa2af-668f-4a28-b62c-805d9cf81c6b)
 ✅ Selected country (fast path): UAE
   Given user selects country                           # stepDefinitions.CountryStoreSelectionSteps.userSelectsCountry()
 ✅ Screenshot + log attached for: Successful login with valid credentials
@@ -520,7 +275,7 @@ Build info: version: '4.14.1', revision: '03f8ede370'
 System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
 Driver info: io.appium.java_client.android.AndroidDriver
 Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4
+Session ID: 10efa2af-668f-4a28-b62c-805d9cf81c6b
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
 	at pages.HomePage.isHomePageDisplayed(HomePage.java:25)

@@ -249,3 +249,15 @@ target/cucumber-reports/
 - mvn clean install
 - allure generate target/allure-results -o target/allure-report --clean
 - allure open target/allure-report
+
+- Run all positive tests:
+- mvn clean test -Dcucumber.filter.tags="@Positive"
+
+- Run multiple tags:
+- mvn clean test -Dcucumber.filter.tags="@Positive or @UI"
+
+- Run only UI tests:
+- mvn clean test -Dcucumber.filter.tags="@UI"
+
+-Run negative tests:
+- mvn clean test -Dcucumber.filter.tags="@Negative"

@@ -453,6 +453,40 @@ public class CountryStoreSelectionPage {
         return filtered.isEmpty();
     }
 
+    public boolean isSearchFieldVisible() {
+        try {
+            WebElement searchField = driver.findElement(SEARCH_BAR);
+            return searchField.isDisplayed();
+        } catch (NoSuchElementException e) {
+            return false;
+        }
+    }
+
+    public boolean doAllCountriesHaveRadioButtons() {
+        // Find all country rows (with content-desc as country name)
+        List<WebElement> countryRows = driver.findElements(
+                AppiumBy.xpath("//android.view.ViewGroup[@content-desc]")
+        );
+
+        System.out.println("DEBUG: Country rows found = " + countryRows.size());
+
+        for (WebElement row : countryRows) {
+            String countryName = row.getAttribute("content-desc");
+
+            // Look for child ViewGroups (radio buttons)
+            List<WebElement> radios = row.findElements(By.className("android.view.ViewGroup"));
+
+            System.out.println("DEBUG: Country = " + countryName + " | Radio candidates = " + radios.size());
+
+            if (radios.isEmpty()) {
+                System.out.println("❌ No radio button found for: " + countryName);
+                return false;
+            }
+        }
+
+        return true;
+    }
+
 
 }
 

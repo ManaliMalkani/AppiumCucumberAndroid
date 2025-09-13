@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="22" passed="20" failed="2" skipped="0">
+<testng-results ignored="0" total="10" passed="9" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-12T22:18:53 IST" name="AppiumCucumberSuite" finished-at="2025-09-12T22:28:49 IST" duration-ms="596284">
+  <suite started-at="2025-09-13T15:33:01 IST" name="AppiumCucumberSuite" finished-at="2025-09-13T15:36:01 IST" duration-ms="179689">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-09-12T22:18:53 IST" name="LoginTests" finished-at="2025-09-12T22:28:49 IST" duration-ms="596284">
+    <test started-at="2025-09-13T15:33:01 IST" name="LoginTests" finished-at="2025-09-13T15:36:01 IST" duration-ms="179689">
       <class name="runners.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:18:53 IST" name="setUpClass" finished-at="2025-09-12T22:18:53 IST" duration-ms="74" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:01 IST" name="setUpClass" finished-at="2025-09-13T15:33:01 IST" duration-ms="73" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@50785f86]]>
+                <![CDATA[org.testng.TestRunner@72b0a004]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:18:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:19:13 IST" duration-ms="20191" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:33:20 IST" duration-ms="18199" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -37,119 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:19:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:19:56 IST" duration-ms="42688" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:19:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:20:34 IST" duration-ms="37801" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:20:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:21:11 IST" duration-ms="37661" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:21:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:21:50 IST" duration-ms="38754" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:21:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:22:28 IST" duration-ms="38074" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:22:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:23:06 IST" duration-ms="38020" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:23:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:23:45 IST" duration-ms="39228" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Select a country from the list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:23:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:24:02 IST" duration-ms="16319" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:33:31 IST" duration-ms="11204" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -165,47 +53,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:24:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:24:34 IST" duration-ms="32210" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Search for a country"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Dropdown Selection"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: searchCountryEditText (tried for 20 second(s) with 500 milliseconds interval)
-Build info: version: '4.14.1', revision: '03f8ede370'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
-Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 5a1dc9d9-c994-444b-b5d6-ce6ced0acf58]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: searchCountryEditText (tried for 20 second(s) with 500 milliseconds interval)
-Build info: version: '4.14.1', revision: '03f8ede370'
-System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
-Driver info: io.appium.java_client.android.AndroidDriver
-Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 5a1dc9d9-c994-444b-b5d6-ce6ced0acf58
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-at pages.CountryStoreSelectionPage.clickCountryDropdown(CountryStoreSelectionPage.java:49)
-at stepDefinitions.CountryStoreSelectionSteps.theUserClicksOnTheSelectCountryDropdown(CountryStoreSelectionSteps.java:30)
-at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkani/Projects/evs-automation/src/test/resources/features/CountryDropdownSelection.feature:9)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:24:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:24:50 IST" duration-ms="15837" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:33:45 IST" duration-ms="13892" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -221,7 +69,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:24:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:25:03 IST" duration-ms="13348" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:33:58 IST" duration-ms="12905" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -237,7 +85,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:25:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:25:14 IST" duration-ms="11444" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:33:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:34:10 IST" duration-ms="12361" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -253,7 +101,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:25:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:25:28 IST" duration-ms="13273" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:34:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:34:22 IST" duration-ms="12081" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -269,7 +117,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:25:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:25:42 IST" duration-ms="14078" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:34:22 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:34:34 IST" duration-ms="12228" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -285,7 +133,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:25:42 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:25:54 IST" duration-ms="12256" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:34:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:34:53 IST" duration-ms="19034" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -301,11 +149,11 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:25:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:26:06 IST" duration-ms="11654" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:34:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:35:07 IST" duration-ms="13589" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["Search with invalid input"]]>
+                <![CDATA["Search for a country"]]>
               </value>
             </param>
             <param index="1">
@@ -317,71 +165,7 @@ at ✽.the user clicks on the Select Country dropdown(file:///Users/manalimalkan
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:26:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:26:33 IST" duration-ms="27037" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Successful Country Store selection"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Country Store Selection Functionality"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:26:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:26:58 IST" duration-ms="25258" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Login button should be disabled when mandatory fields are missing"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Login Functionality"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:26:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:27:26 IST" duration-ms="28338" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Login button should be disabled when mandatory fields are missing"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Login Functionality"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:27:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:27:54 IST" duration-ms="27678" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Login button should be disabled when mandatory fields are missing"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Login Functionality"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:27:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-12T22:28:49 IST" duration-ms="54978" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:35:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-09-13T15:36:01 IST" duration-ms="54080" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -401,7 +185,7 @@ Build info: version: '4.14.1', revision: '03f8ede370'
 System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
 Driver info: io.appium.java_client.android.AndroidDriver
 Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4]]>
+Session ID: 10efa2af-668f-4a28-b62c-805d9cf81c6b]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by AppiumBy.accessibilityId: homeTab (tried for 20 second(s) with 500 milliseconds interval)
@@ -409,7 +193,7 @@ Build info: version: '4.14.1', revision: '03f8ede370'
 System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.7.7', java.version: '24.0.2'
 Driver info: io.appium.java_client.android.AndroidDriver
 Capabilities {appium:app: /Users/manalimalkani/Projec..., appium:appActivity: .SplashActivity, appium:appPackage: com.maf.evs, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {app: /Users/manalimalkani/Projec..., appActivity: .SplashActivity, appPackage: com.maf.evs, automationName: UiAutomator2, deviceName: emulator-5554, platformName: ANDROID}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_arm64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:pixelRatio: 2.625, appium:platformVersion: 16, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: e50df683-6ff6-4c4e-9fd7-7ae0b0bae5a4
+Session ID: 10efa2af-668f-4a28-b62c-805d9cf81c6b
 at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
 at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
 at pages.HomePage.isHomePageDisplayed(HomePage.java:25)
@@ -421,7 +205,7 @@ at ✽.the user should be navigated to the home screen(file:///Users/manalimalka
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-12T22:28:49 IST" name="tearDownClass" finished-at="2025-09-12T22:28:49 IST" duration-ms="18" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@6fdbe764]" started-at="2025-09-13T15:36:01 IST" name="tearDownClass" finished-at="2025-09-13T15:36:01 IST" duration-ms="9" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

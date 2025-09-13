@@ -111,4 +111,18 @@ public class CountryStoreSelectionSteps {
         );
         System.out.println("✅ Verified no countries are displayed");
     }
+
+    @Then("the search field should be visible")
+    public void theSearchFieldShouldBeVisible() {
+        boolean visible = countryStoreSelectionPage.isSearchFieldVisible();
+        Assert.assertTrue(visible, "❌ Search field is NOT visible on the country dropdown!");
+        System.out.println("✅ Search field is visible.");
+    }
+
+    @Then("each country option should have a radio button")
+    public void eachCountryOptionShouldHaveARadioButton() {
+        boolean result = countryStoreSelectionPage.doAllCountriesHaveRadioButtons();
+        Assert.assertTrue(result, "❌ Some country options are missing radio buttons!");
+        System.out.println("✅ All country options have radio buttons.");
+    }
 }
